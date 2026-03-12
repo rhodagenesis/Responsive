@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RESPONSIVE SITE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <p>LOGO HERE</p>
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Product</li>
+          <li>Contact</li>
+        </ul>
+
+        <img onclick="showNav()" src="./assets/menu.png" alt="" />
+      </nav>
+      <header>
+        <!-- left -->
+        <div class="left">
+          <h1>Register Your Children at Smharty School</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti,
+            soluta facilis. Repellat repellendus ratione magni repudiandae.
+          </p>
+          <div class="buttons">
+            <button style="background-color: tomato; color: white">
+              Sign Up
+            </button>
+            <button style="border: 2px solid tomato; color: tomato">
+              Sign In
+            </button>
+          </div>
+        </div>
+        <!-- Right -->
+        <div class="right">
+          <img src="./assets/student1.png" alt="" />
+        </div>
+      </header>
+    </div>
+
+    <!-- Side Nav -->
+    <div onclick="" class="side-nav">
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
+        consequuntur at ipsum nostrum hic libero molestias soluta culpa sunt
+        consequatur? Tempore eos provident atque illum dolor quisquam quos.
+        Ducimus, et.
+      </p>
+    </div>
+
+    <!-- Overlay -->
+    <!-- <div class="overlay"></div> -->
+
+    <script>
+      const sideNav = document.querySelector(".side-nav");
+
+      function showNav() {
+        sideNav.style.transform = "translateX(-50px)";
+      }
+
+      sideNav.addEventListener("click", () => {
+        sideNav.style.transform = "translateX(-800px)";
+        sideNav.style.display = "none";
+      });
+
+      overlay.addEventListener("click", () => {
+        sideNav.style.transform = "translateX(-800px)";
+      });
+    </script>
+  </body>
+</html>

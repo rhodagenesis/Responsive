@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+button {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 10px;
+  background-color: transparent;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+}
+
+.side-nav {
+  width: 100%;
+  height: 100svh;
+  padding: 20px;
+  background-color: rgb(255, 255, 255);
+  position: fixed;
+  top: 0;
+  transition: all 0.3s ease;
+  transform: translateX(-800px);
+  z-index: 2;
+}
+
+.overlay {
+  width: 100%;
+  height: 100svh;
+  background-color: rgba(255, 255, 255, 0.685);
+  position: fixed;
+  top: 0;
+  display: none;
+  z-index: 1;
+}
+
+nav img {
+  display: none;
+  width: 20px;
+}
+
+nav p {
+  font-weight: 600;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+li {
+  list-style: none;
+  font-size: 13px;
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+header {
+  display: flex;
+  align-items: center;
+}
+
+.container {
+  padding: 0 100px;
+}
+
+header .left {
+  flex-basis: 50%;
+  width: 100%;
+}
+
+header .left h1 {
+  font-size: 44px;
+}
+
+header .left p {
+  opacity: 0.6;
+  font-size: 14px;
+  margin: 15px 0;
+  max-width: 85%;
+}
+
+header .right {
+  flex-basis: 50%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buttons {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+@media only screen and (max-width: 750px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  ul {
+    display: none;
+  }
+
+  .buttons {
+    margin: 30px 0;
+  }
+
+  nav img {
+    display: flex;
+  }
+
+  header {
+    margin-top: 30px;
+    flex-direction: column;
+  }
+
+  header .left h1 {
+    font-size: 25px;
+  }
+  header .left p {
+    max-width: 100%;
+  }
+
+  header .left {
+    flex-basis: 100%;
+    text-align: center;
+  }
+  header .right {
+    flex-basis: 100%;
+  }
+
+  header .right img {
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 751px) {
+  .overlay {
+    display: none;
+  }
+
+  .side-nav {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 751px) and (max-width: 1150px) {
+  .container {
+    padding: 0 50px;
+  }
+
+  .buttons {
+    margin: 30px 0;
+  }
+
+  header .left h1 {
+    font-size: 35px;
+  }
+  header .left p {
+    max-width: 100%;
+  }
+
+  header .left {
+    flex-basis: 100%;
+  }
+  header .right {
+    flex-basis: 100%;
+  }
+
+  header .right img {
+    width: 100%;
+  }
+}
